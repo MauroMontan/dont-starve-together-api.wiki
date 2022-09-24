@@ -7,6 +7,6 @@
 | Tecnologies used in this project|
 | Database stuff                  |
 | Run locally                     |
-| API DO DOCUMENTATION            |
+| API documentation               |
 | Database stuff                  |
 
