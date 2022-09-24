@@ -4,7 +4,7 @@
 
 | Content                         |
 |-------------------------------- | 
-| Tecnologies used in this project|
+| Development tools and resources |
 | Database stuff                  |
 | Run locally                     |
 | API documentation               |
