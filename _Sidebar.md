@@ -1,1 +1,1 @@
-custom sidebar
+Hi! here you will find every information about the development of this project
