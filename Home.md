@@ -10,8 +10,3 @@
 | API DO DOCUMENTATION            |
 | Database stuff                  |
 
-
-
-
-
-@MauroMontan
